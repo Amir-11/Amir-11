@@ -1,0 +1,71 @@
+﻿<svg width="850" height="168" viewBox="0 0 850 168" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="flowGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="35%" stop-color="#a855f7" />
+      <stop offset="70%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#ec4899" />
+    </linearGradient>
+    <style>
+      .outer-frame { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+      .node-card { fill: #161b22; stroke: #30363d; stroke-width: 1.2; }
+      .pill { fill: #0d1117; stroke: #21262d; stroke-width: 1; }
+      .header-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; font-weight: 700; fill: #f0f6fc; letter-spacing: 0.08em; }
+      .sub-mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; fill: #8b949e; }
+      .step-tag { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 9.5px; font-weight: 700; letter-spacing: 0.06em; }
+      .node-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #f0f6fc; }
+      .pill-text { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; fill: #c9d1d9; }
+      .flow-line { stroke: url(#flowGrad); stroke-width: 2; stroke-dasharray: 5 4; animation: dashFlow 1.5s linear infinite; }
+      @keyframes dashFlow { to { stroke-dashoffset: -18; } }
+    </style>
+  </defs>
+
+  <!-- Main Container -->
+  <rect x="1" y="1" width="848" height="166" rx="12" class="outer-frame" />
+
+  <!-- Top Header -->
+  <text x="20" y="25" class="header-mono">SYSTEM ARCHITECTURE // PRODUCTION PIPELINE</text>
+  <text x="678" y="25" class="sub-mono">END-TO-END EXECUTION FLOW</text>
+  <line x1="20" y1="36" x2="830" y2="36" stroke="#21262d" stroke-width="1" />
+
+  <!-- Animated Connector Lines -->
+  <line x1="205" y1="98" x2="225" y2="98" class="flow-line" />
+  <line x1="415" y1="98" x2="435" y2="98" class="flow-line" />
+  <line x1="625" y1="98" x2="645" y2="98" class="flow-line" />
+
+  <!-- NODE 1: CLIENT -->
+  <rect x="20" y="48" width="185" height="102" rx="9" class="node-card" />
+  <text x="32" y="66" class="step-tag" fill="#38bdf8">01 // INTERFACE</text>
+  <text x="32" y="84" class="node-title">Client &amp; UI Layer</text>
+  <rect x="32" y="95" width="161" height="20" rx="4" class="pill" />
+  <text x="40" y="108" class="pill-text">React · Vite · Tailwind</text>
+  <rect x="32" y="120" width="161" height="20" rx="4" class="pill" />
+  <text x="40" y="133" class="pill-text">TanStack · TypeScript</text>
+
+  <!-- NODE 2: RUNTIME & API -->
+  <rect x="230" y="48" width="185" height="102" rx="9" class="node-card" />
+  <text x="242" y="66" class="step-tag" fill="#a855f7">02 // COMPUTE</text>
+  <text x="242" y="84" class="node-title">Edge &amp; API Runtime</text>
+  <rect x="242" y="95" width="161" height="20" rx="4" class="pill" />
+  <text x="250" y="108" class="pill-text">Bun · Node · REST/RPC</text>
+  <rect x="242" y="120" width="161" height="20" rx="4" class="pill" />
+  <text x="250" y="133" class="pill-text">Cloudflare Workers</text>
+
+  <!-- NODE 3: DATA & ON-CHAIN -->
+  <rect x="440" y="48" width="185" height="102" rx="9" class="node-card" />
+  <text x="452" y="66" class="step-tag" fill="#10b981">03 // STATE &amp; CHAIN</text>
+  <text x="452" y="84" class="node-title">Data &amp; Solana RPC</text>
+  <rect x="452" y="95" width="161" height="20" rx="4" class="pill" />
+  <text x="460" y="108" class="pill-text">Supabase · PostgreSQL</text>
+  <rect x="452" y="120" width="161" height="20" rx="4" class="pill" />
+  <text x="460" y="133" class="pill-text">Drizzle · Solana Web3</text>
+
+  <!-- NODE 4: INTELLIGENCE -->
+  <rect x="650" y="48" width="180" height="102" rx="9" class="node-card" />
+  <text x="662" y="66" class="step-tag" fill="#ec4899">04 // AGENTIC AI</text>
+  <text x="662" y="84" class="node-title">LLM &amp; Automation</text>
+  <rect x="662" y="95" width="156" height="20" rx="4" class="pill" />
+  <text x="670" y="108" class="pill-text">Claude Code · Gemini</text>
+  <rect x="662" y="120" width="156" height="20" rx="4" class="pill" />
+  <text x="670" y="133" class="pill-text">Autonomous Workflows</text>
+</svg>
