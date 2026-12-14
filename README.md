@@ -5,3 +5,5 @@
 <a href="https://www.youtube.com/watch?v=0G3xwKGlfoc" target="_blank"><img src="./soundtrack-card.svg" alt="Play Profile Soundtrack" width="100%" /></a>
 <br/><br/>
 <img src="./telemetry-board.svg" alt="System Telemetry Bento" width="100%" />
+<br/><br/>
+<img src="./status-strip.svg" alt="Live Production Endpoints" width="100%" />
