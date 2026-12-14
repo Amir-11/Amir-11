@@ -1,0 +1,68 @@
+﻿<svg width="850" height="175" viewBox="0 0 850 175" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="neonLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#a855f7" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+    <linearGradient id="progressFill" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+    <style>
+      .panel { fill: #0d1117; stroke: #30363d; stroke-width: 1.5; }
+      .sub-box { fill: #161b22; stroke: #21262d; stroke-width: 1; }
+      .mono-label { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.08em; }
+      .card-title { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 14px; font-weight: 700; fill: #f0f6fc; }
+      .card-desc { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #8b949e; }
+      .metric-val { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 18px; font-weight: 800; fill: #f0f6fc; }
+      .metric-sub { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; fill: #8b949e; }
+      .pulse { animation: blink 2s ease-in-out infinite; }
+      @keyframes blink { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    </style>
+  </defs>
+
+  <!-- CARD 1: ACTIVE SHIPPING PIPELINE -->
+  <rect x="1" y="1" width="274" height="173" rx="12" class="panel" />
+  <circle cx="20" cy="22" r="4" fill="#10b981" class="pulse" />
+  <text x="31" y="25" class="mono-label" fill="#10b981">SHIPPING // PROD</text>
+  <text x="16" y="49" class="card-title">Upgradrrr &amp; SaaS Suite</text>
+  <text x="16" y="67" class="card-desc">Multi-tenant vertical SaaS, automated</text>
+  <text x="16" y="82" class="card-desc">workflows &amp; full-stack web systems.</text>
+
+  <rect x="16" y="100" width="244" height="56" rx="8" class="sub-box" />
+  <text x="26" y="118" class="mono-label" fill="#8b949e">SPRINT VELOCITY</text>
+  <text x="215" y="118" class="mono-label" fill="#38bdf8">94%</text>
+  <rect x="26" y="128" width="224" height="6" rx="3" fill="#21262d" />
+  <rect x="26" y="128" width="210" height="6" rx="3" fill="url(#progressFill)" />
+  <text x="26" y="147" class="metric-sub">TS · React · Supabase · Cloudflare</text>
+
+  <!-- CARD 2: ON-CHAIN & AI TELEMETRY -->
+  <rect x="288" y="1" width="274" height="173" rx="12" class="panel" />
+  <circle cx="307" cy="22" r="4" fill="#a855f7" class="pulse" />
+  <text x="318" y="25" class="mono-label" fill="#a855f7">SYSTEMS // TELEMETRY</text>
+  <text x="303" y="49" class="card-title">Solana &amp; Agentic Workflows</text>
+  <text x="303" y="67" class="card-desc">Real-time RPC indexing, wallet PnL</text>
+  <text x="303" y="82" class="card-desc">intelligence &amp; autonomous LLM agents.</text>
+
+  <rect x="303" y="100" width="118" height="56" rx="8" class="sub-box" />
+  <text x="313" y="124" class="metric-val">11+</text>
+  <text x="313" y="143" class="metric-sub">ACTIVE REPOS</text>
+
+  <rect x="429" y="100" width="118" height="56" rx="8" class="sub-box" />
+  <text x="439" y="124" class="metric-val">100%</text>
+  <text x="439" y="143" class="metric-sub">TS MAXXI</text>
+
+  <!-- CARD 3: DIRECT UPLINK ENDPOINT -->
+  <rect x="575" y="1" width="274" height="173" rx="12" class="panel" />
+  <circle cx="594" cy="22" r="4" fill="#38bdf8" class="pulse" />
+  <text x="605" y="25" class="mono-label" fill="#38bdf8">UPLINK // ENDPOINTS</text>
+  <text x="590" y="49" class="card-title">Collaborate &amp; Build</text>
+  <text x="590" y="67" class="card-desc">Open for custom SaaS architecture,</text>
+  <text x="590" y="82" class="card-desc">AI automation &amp; Web3 engineering.</text>
+
+  <rect x="590" y="100" width="244" height="56" rx="8" class="sub-box" />
+  <text x="602" y="121" class="mono-label" fill="#10b981">POST /v1/connect</text>
+  <text x="602" y="137" class="metric-sub">Agency: Upgradrrr Digital</text>
+  <text x="602" y="150" class="metric-sub">Handle: @Amir-11 · GitHub</text>
+</svg>
