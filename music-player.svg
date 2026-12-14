@@ -34,18 +34,15 @@
   <circle cx="44" cy="42" r="20" fill="#161b22" stroke="url(#accentGrad)" stroke-width="1.5" />
   <polygon points="40,34 52,42 40,50" fill="#f0f6fc" />
 
-  <!-- Soundtrack & Duration Badges -->
   <rect x="80" y="18" width="96" height="18" rx="4" class="tag-bg" />
   <text x="90" y="30" class="tag-text">SOUNDTRACK</text>
 
   <rect x="184" y="18" width="48" height="18" rx="4" class="tag-bg" />
   <text x="193" y="30" class="duration-text">03:28</text>
 
-  <!-- Track Title & Subtitle -->
   <text x="80" y="54" class="title">addiction — LONOWN &amp; Asenssia</text>
   <text x="80" y="70" class="subtitle">Click anywhere on this card to launch audio on YouTube</text>
 
-  <!-- Animated Equalizer Bars -->
   <g transform="translate(610, 26)">
     <rect x="0"  y="0" width="4" height="32" rx="2" class="bar b1" />
     <rect x="8"  y="0" width="4" height="32" rx="2" class="bar b2" />
@@ -54,7 +51,6 @@
     <rect x="32" y="0" width="4" height="32" rx="2" class="bar b5" />
   </g>
 
-  <!-- Right Action Pill -->
   <rect x="675" y="25" width="150" height="34" rx="8" fill="#161b22" stroke="#30363d" stroke-width="1.2" />
   <circle cx="695" cy="42" r="4" fill="#ef4444" />
   <text x="708" y="46" class="cta-text">PLAY ON YOUTUBE</text>
