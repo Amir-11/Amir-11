@@ -1,4 +1,4 @@
-﻿<p align="center"><img src="./banner.png?v=4" alt="NOTHING SERIOUS - THIS ACC IS FOR FUN ONLY" width="100%" /></p>
+﻿<p align="center"><img src="./banner-v4.png" alt="NOTHING SERIOUS - THIS ACC IS FOR FUN ONLY" width="100%" /></p>
 
 <img src="./hero-terminal.svg?v=95" alt="Amir-11 Terminal Hero" width="100%" />
 <br/><br/>
@@ -9,6 +9,7 @@
 <img src="./telemetry-board.svg?v=95" alt="System Telemetry Bento" width="100%" />
 <br/><br/>
 <img src="./status-strip.svg?v=95" alt="Live Production Endpoints" width="100%" />
+
 
 
 
