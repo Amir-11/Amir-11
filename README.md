@@ -8,7 +8,7 @@
 <br/><br/>
 <img src="./telemetry-board.svg?v=95" alt="System Telemetry Bento" width="100%" />
 <br/><br/>
-<img src="./status-strip.svg?v=95" alt="Live Production Endpoints" width="100%" />
+<img src="./status-strip.svg?v=95" alt="Live Production Endpoints" width="100%" /> Automated by SplingBot
 
 
 
