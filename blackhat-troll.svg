@@ -1,9 +1,1 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64">
-  <rect width="880" height="64" rx="8" fill="#050608" stroke="#161b22"/>
-  <g fill="#e6edf3">
-    <animateTransform attributeName="transform" type="translate" values="28,14; 790,14; 28,14" dur="14s" repeatCount="indefinite"/>
-    <rect x="0" y="24" width="44" height="5" rx="2"/>
-    <path d="M9 24 L12 4 L32 4 L35 24 Z"/>
-    <rect x="11" y="18" width="22" height="3" fill="#050608"/>
-  </g>
-</svg>
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="880" height="64" viewBox="0 0 880 64"><rect width="880" height="64" rx="8" fill="#050608" stroke="#161b22"/><g fill="#e6edf3"><animateTransform attributeName="transform" type="translate" values="28,14; 790,14; 28,14" dur="14s" repeatCount="indefinite"/><rect x="0" y="24" width="44" height="5" rx="2"/><path d="M9 24 L12 4 L32 4 L35 24 Z"/><rect x="11" y="18" width="22" height="3" fill="#050608"/></g></svg>
