@@ -1,0 +1,15 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" width="880" height="120" viewBox="0 0 880 120">
+  <rect width="880" height="120" rx="8" fill="#050608" stroke="#1f2937"/>
+  <g fill="#39d353">
+    <rect x="24" y="24" width="14" height="14" rx="2">
+      <animate attributeName="opacity" values="1;0.1;1" dur="0.7s" repeatCount="indefinite"/>
+    </rect>
+    <rect x="44" y="24" width="14" height="14" rx="2" opacity="0.4"/>
+    <rect x="64" y="24" width="14" height="14" rx="2">
+      <animate attributeName="y" values="24;18;24" dur="1.1s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="96" y="36" fill="#39d353" font-family="monospace" font-size="13">CRON_GRAPH: ACTIVE (0% EFFORT)</text>
+  <text x="24" y="74" fill="#e6edf3" font-family="monospace" font-size="15">some commits are automated. the graph is strictly for aesthetic purposes.</text>
+  <text x="24" y="98" fill="#6e7681" font-family="monospace" font-size="11">nothing here is real. refresh to cope.</text>
+</svg>
